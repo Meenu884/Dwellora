@@ -1,0 +1,2 @@
+# Dwellora uses the Python standard library only.
+# No third-party packages are required. Do NOT run pip install.

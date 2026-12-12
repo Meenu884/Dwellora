@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+database/*.db
+database/*.db-journal
+database/.secret
+.env
+.vscode/
+.DS_Store
